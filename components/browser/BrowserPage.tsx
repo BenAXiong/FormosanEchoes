@@ -515,7 +515,7 @@ export default function BrowserPage({ songs, artists, initialSongId, initialArti
         <div className="sticky top-0 z-20 bg-[#0f0f16]">
           <div className="lg:hidden flex items-center px-4 py-2 border-b border-white/5">
             <button onClick={goHome} className="flex items-center hover:opacity-80 transition-opacity" aria-label={t('goHome')}>
-              <img src="/FE_logo_1d.png" alt="Logo" className="w-7 h-7 object-contain mr-2" />
+              <img src="/logo.png" alt="Logo" className="w-7 h-7 object-contain mr-2" />
               <span className="text-white font-bold text-sm tracking-tight">{t('appName')}</span>
             </button>
             <div className="ml-auto flex items-center gap-4">
@@ -1162,7 +1162,7 @@ export default function BrowserPage({ songs, artists, initialSongId, initialArti
           ) : (
             <div className="relative flex flex-col items-center justify-center h-full px-8 text-center bg-[#07070a] overflow-hidden">
               <div className="absolute inset-0 opacity-[0.04] pointer-events-none select-none">
-                <img src="/FE_logo_1d.png" alt="" className="w-full h-full object-cover" />
+                <img src="/logo.png" alt="" className="w-full h-full object-cover" />
               </div>
               <div className="relative z-10 flex flex-col items-center justify-center p-12 text-center">
                 <p className="text-white/20 text-sm max-w-xs">

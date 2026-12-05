@@ -29,7 +29,7 @@ export default async function LoginPage({
   return (
     <main className="min-h-screen bg-[#0a0a0f] flex items-center justify-center">
       <div className="flex flex-col items-center gap-6 px-8 py-10 rounded-2xl border border-white/8 bg-white/3">
-        <img src="/FE_logo_1d.png" alt="Formosan Echoes" className="w-12 h-12 rounded-full object-cover" />
+        <img src="/logo.png" alt="Formosan Echoes" className="w-12 h-12 object-contain" />
         <div className="text-center">
           <p className="text-white font-bold text-base tracking-tight">Formosan Echoes</p>
           <p className="text-stone-500 text-xs mt-0.5">Admin access</p>

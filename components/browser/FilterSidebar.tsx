@@ -188,7 +188,7 @@ export default function FilterSidebar({
           className="flex items-center gap-3 hover:opacity-80 transition-opacity"
           aria-label={t('goHome')}
         >
-          <img src="/FE_logo_1d.png" alt="Logo" className="w-8 h-8 rounded-full object-cover" />
+          <img src="/logo.png" alt="Logo" className="w-8 h-8 object-contain" />
           <p className="text-white font-bold text-sm tracking-tight">{t('appName')}</p>
         </button>
       </div>
